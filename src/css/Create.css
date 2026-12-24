@@ -1,0 +1,101 @@
+.maincreate {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.head {
+    text-align: center;
+    color: #198754;
+    font-size: 28px;
+}
+
+.create-description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.fristcreate {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.fristcreate label {
+    font-weight: 600;
+    color: #333;
+}
+
+.fristcreate input {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.fristcreate input:focus {
+    border-color: #198754;
+    box-shadow: 0 0 5px rgba(25, 135, 84, 0.2);
+}
+
+.fristcreate button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #198754;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.fristcreate button:hover {
+    background: #146c43;
+}
+
+.fristcreate button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.create-preview {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.create-preview img {
+    width: 180px;
+    height: 160px;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 5px;
+}
+
+.create-preview button {
+    display: block;
+    width: 150px;
+    margin: 10px auto;
+    background: #dc3545;
+}
+
+.create-error {
+    color: #dc3545;
+    background: #fff0f0;
+    padding: 12px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .maincreate {
+        margin: 15px;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,25 @@
+.newregister{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 28vh;
+    left:40vw;
+    gap: 20px;
+    border: 2px solid black;
+    height: 70vh;
+    width: 30vw;
+    background-color:darkcyan;
+    align-items: center;
+   
+  
+}
+.newregister input{
+    margin-top: 20px;
+}
+Link{
+    margin-bottom: 20px;
+}
+.rakesh{
+    display: flex;
+    gap: 10px;
+}

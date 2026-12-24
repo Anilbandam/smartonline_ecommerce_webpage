@@ -1,0 +1,38 @@
+.Maindiv{
+    background-color: bisque;
+    border: 2px solid black;
+    width: 50vw;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    margin-left:20vw;
+    flex-direction:column;
+
+
+}
+.frist{
+    height: 10vh;
+  
+}
+.second{
+     height: 70vh;
+  
+   
+
+}
+.subsecond{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 800;
+    text-align: center;
+}
+.delete{
+    display: inline-block;
+    width: 5vw;
+    height: 5vh;
+}
